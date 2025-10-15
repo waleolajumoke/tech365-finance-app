@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance App</title>
+    <link rel="stylesheet" href="./style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+    <div class="container">
+        <div class="balance-card">
+            <h3>Your Balance</h3>
+            <h1 id="balance">₦0.00</h1>
+        </div>
+
+        <div class="summary-card">
+            <div class="income-card">
+                <h3>Income</h3>
+                <h1 id="income">₦0.00</h1>
+            </div>
+            <div class="expense-card">
+                <h3>Expense</h3>
+                <h1 id="expense">₦0.00</h1>
+            </div>
+        </div>
+
+        <form action="" class="transaction-form">
+            <div id="info" class="expense"></div>
+            <input type="text" placeholder="Description" id="description" required>
+            <input type="number" placeholder="Amount" id="amount" required>
+
+            <div class="radio-buttons">
+                <input type="radio" name="transaction-type" value="income" id="income-radio" checked>
+                <label for="">Income</label>
+                <input type="radio" name="transaction-type" value="expense" id="expense-radio">
+                <label for="">Expense</label>
+            </div>
+
+            <button type="submit" id="add-transaction">Add Transaction</button>
+        </form>
+
+        <div class="recent-transaction">
+            <h2>Recent Transaction</h2>
+            <ul id="transaction-list">
+                <li class="income">Income N500</li>
+                 <li class="expense">Income N500</li>
+            </ul>
+        </div>
+    </div>
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

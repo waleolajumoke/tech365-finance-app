@@ -1,0 +1,118 @@
+*{  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 300;
+    font-size: 12px;
+}
+
+.container{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+.balance-card{
+    background-image: linear-gradient(to right, #6a0dad, #a55eea);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.summary-card{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.income-card{
+    background-color: #d4edda7a;
+    color: green;
+}
+
+.expense-card{
+    background-color: #f8d7da49;
+    color: red;
+}
+
+.income-card, .expense-card{
+    flex: 1;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 10px;
+}
+
+.transaction-form{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+.transaction-form input{
+    margin-bottom: 20px;
+    padding: 15px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+.radio-buttons{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+}
+.radio-buttons label{
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+button{
+    padding: 20px;
+    border: none;
+      background-image: linear-gradient(to right, #6a0dad, #a55eea);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 5px;
+}
+button:hover{
+    background-image: linear-gradient(to right, black, #343434);
+}
+
+.recent-transaction{
+    margin-top: 20px;
+}
+.recent-transaction h2{
+    margin-bottom: 10px;
+}
+.recent-transaction ul{
+    list-style: none;
+    padding: 0;
+}
+.recent-transaction li{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    align-items: center;
+}
+.recent-transaction li.income{
+    color: green
+}
+.recent-transaction li.expense, .expense{
+    color: red
+}
+
